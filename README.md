@@ -67,6 +67,10 @@ I'm also a doctoral student in Information Studies at Tampere University, resear
 
 **UX & interactive demos**
 
+- **StudioStart** — An accessible guide prototype for Lahti main library media and music services. Independent prototype — not an official library booking system.
+  [Demo](https://karinehei.github.io/studiostart-accessible-library-guide/#/) ·
+  [Code](https://github.com/karinehei/studiostart-accessible-library-guide)
+
 - **Matkalle** — Journey planning and ticket-selection prototype.
   [Demo](https://karinehei.github.io/matkalle-figma/) ·
   [Code](https://github.com/karinehei/matkalle-figma)
